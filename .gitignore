@@ -1,0 +1,12 @@
+**/.vscode/*
+**/.DS_Store
+**/*.swp
+
+.env
+node_modules
+nextjs/.env.*
+**/.env\.*
+**/*env/
+**/__pycache__/
+
+**/.env.*
